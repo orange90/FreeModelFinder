@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T03:56:49.793Z",
-  "reportPath": "reports/provider-free-model-audit-2026-11-28.md",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:03:52.941Z",
+  "reportPath": "reports/provider-free-model-audit-2026-11-29.md",
   "totalModels": 45,
   "providers": [
     {
@@ -339,16 +339,9 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-27",
+    "comparedWith": "2026-11-28",
     "added": [],
-    "removed": [
-      {
-        "provider": "openrouter",
-        "id": "inclusionai/ling-3.2-flash:free",
-        "displayName": "inclusionAI: Ling 3.2 Flash (free)",
-        "contextWindow": 1048576
-      }
-    ],
+    "removed": [],
     "comparedProviders": [
       "openrouter",
       "gemini",
