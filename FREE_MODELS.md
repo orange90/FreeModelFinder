@@ -2,15 +2,23 @@
 
 <!-- 此文件由 scripts/update-readme-audit.mjs 自动生成，请勿手动编辑。 -->
 
-> 最近目录审计：**2026-12-01（Asia/Shanghai）** · **45** 个免费模型入口 · **7/10** 个 Provider 正常。
+> 最近目录审计：**2026-12-03（Asia/Shanghai）** · **45** 个免费模型入口 · **7/10** 个 Provider 正常。
 
-[返回项目 README](README.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-01.md)
+[返回项目 README](README.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-03.md)
 
 这份列表每天由 GitHub Actions 通过各 Provider 的模型目录接口刷新，并应用 FreeModelFinder 核心层的免费规则。它不执行真实推理，不代表无限额度、永久免费或生产级可用。同一上游模型通过多个 Provider 提供时会分别计数，因为对应的账号资格、额度和 Gateway 模型 ID 不同。
 
 ## 今日变化
 
-与 2026-11-30 相比，成功比较的 7 个 Provider 模型清单没有变化。
+与 2026-12-01 相比，在成功比较的 7 个 Provider 中：**新增 1 个，移除 1 个**。
+
+### 新增
+
+- `openrouter:scaledown/toolcall:free`
+
+### 移除
+
+- `openrouter:particle-ai/particle-1:free`
 
 ## Provider 汇总
 
@@ -47,8 +55,8 @@
 | `openrouter:nvidia/nemotron-3.5-lightning:free`                 | NVIDIA: Nemotron 3.5 Lightning (free) |         1M |
 | `openrouter:nvidia/nemotron-3.5-super-vl:free`                  | NVIDIA: Nemotron 3.5 Super VL (free)  |         1M |
 | `openrouter:openrouter/free`                                    | Free Models Router                    |       200K |
-| `openrouter:particle-ai/particle-1:free`                        | Particle AI: Particle-1 (free)        |         1M |
 | `openrouter:recursive/flint-v1.0:free`                          | Recursive: Flint (free)               |     262.1K |
+| `openrouter:scaledown/toolcall:free`                            | ScaleDown: Toolcall (free)            |         1M |
 
 ### Google Gemini
 
