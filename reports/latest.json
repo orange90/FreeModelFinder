@@ -1,19 +1,24 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:28:19.880Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-03.md",
-  "totalModels": 45,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:34:39.389Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-04.md",
+  "totalModels": 47,
   "providers": [
     {
       "id": "openrouter",
       "display": "OpenRouter",
       "status": "ok",
-      "count": 11,
+      "count": 13,
       "freeType": "零价格模型",
       "freeBasis": "实时目录中仅保留 `:free` 或 `openrouter/free`、输入输出价格均为 0、仅输出文本的模型",
       "risk": "免费账号通常共享日请求额度；上游目录和限额会变",
       "models": [
+        {
+          "id": "~recursive/flint-latest:free",
+          "displayName": "Recursive: Flint Latest (free)",
+          "contextWindow": 262144
+        },
         {
           "id": "baidu/ernie-5.5-flash-preview:free",
           "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -60,8 +65,13 @@
           "contextWindow": 200000
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "displayName": "Recursive: Flint (free)",
+          "id": "particle-ai/particle-1:free",
+          "displayName": "Particle AI: Particle-1 (free)",
+          "contextWindow": 1048576
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "displayName": "Recursive: Flint 1.1 (free)",
           "contextWindow": 262144
         },
         {
@@ -339,21 +349,33 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-01",
+    "comparedWith": "2026-12-03",
     "added": [
       {
         "provider": "openrouter",
-        "id": "scaledown/toolcall:free",
-        "displayName": "ScaleDown: Toolcall (free)",
-        "contextWindow": 1000000
-      }
-    ],
-    "removed": [
+        "id": "~recursive/flint-latest:free",
+        "displayName": "Recursive: Flint Latest (free)",
+        "contextWindow": 262144
+      },
       {
         "provider": "openrouter",
         "id": "particle-ai/particle-1:free",
         "displayName": "Particle AI: Particle-1 (free)",
         "contextWindow": 1048576
+      },
+      {
+        "provider": "openrouter",
+        "id": "recursive/flint-v1.1:free",
+        "displayName": "Recursive: Flint 1.1 (free)",
+        "contextWindow": 262144
+      }
+    ],
+    "removed": [
+      {
+        "provider": "openrouter",
+        "id": "recursive/flint-v1.0:free",
+        "displayName": "Recursive: Flint (free)",
+        "contextWindow": 262144
       }
     ],
     "comparedProviders": [
