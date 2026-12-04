@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:34:39.389Z",
+  "generatedAt": "2026-12-04T11:04:43.730Z",
   "reportPath": "reports/provider-free-model-audit-2026-12-04.md",
   "totalModels": 47,
   "providers": [
@@ -349,35 +349,9 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-03",
-    "added": [
-      {
-        "provider": "openrouter",
-        "id": "~recursive/flint-latest:free",
-        "displayName": "Recursive: Flint Latest (free)",
-        "contextWindow": 262144
-      },
-      {
-        "provider": "openrouter",
-        "id": "particle-ai/particle-1:free",
-        "displayName": "Particle AI: Particle-1 (free)",
-        "contextWindow": 1048576
-      },
-      {
-        "provider": "openrouter",
-        "id": "recursive/flint-v1.1:free",
-        "displayName": "Recursive: Flint 1.1 (free)",
-        "contextWindow": 262144
-      }
-    ],
-    "removed": [
-      {
-        "provider": "openrouter",
-        "id": "recursive/flint-v1.0:free",
-        "displayName": "Recursive: Flint (free)",
-        "contextWindow": 262144
-      }
-    ],
+    "comparedWith": "2026-12-04",
+    "added": [],
+    "removed": [],
     "comparedProviders": [
       "openrouter",
       "gemini",

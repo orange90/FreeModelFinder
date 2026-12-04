@@ -10,17 +10,7 @@
 
 ## 今日变化
 
-与 2026-12-03 相比，在成功比较的 7 个 Provider 中：**新增 3 个，移除 1 个**。
-
-### 新增
-
-- `openrouter:~recursive/flint-latest:free`
-- `openrouter:particle-ai/particle-1:free`
-- `openrouter:recursive/flint-v1.1:free`
-
-### 移除
-
-- `openrouter:recursive/flint-v1.0:free`
+与 2026-12-04 相比，成功比较的 7 个 Provider 模型清单没有变化。
 
 ## Provider 汇总
 
