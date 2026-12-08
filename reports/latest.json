@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T03:32:42.018Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-07.md",
-  "totalModels": 47,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:44:41.385Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-08.md",
+  "totalModels": 46,
   "providers": [
     {
       "id": "openrouter",
       "display": "OpenRouter",
       "status": "ok",
-      "count": 13,
+      "count": 12,
       "freeType": "零价格模型",
       "freeBasis": "实时目录中仅保留 `:free` 或 `openrouter/free`、输入输出价格均为 0、仅输出文本的模型",
       "risk": "免费账号通常共享日请求额度；上游目录和限额会变",
@@ -18,11 +18,6 @@
           "id": "~recursive/flint-latest:free",
           "displayName": "Recursive: Flint Latest (free)",
           "contextWindow": 262144
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "contextWindow": 1024000
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -349,9 +344,16 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-06",
+    "comparedWith": "2026-12-07",
     "added": [],
-    "removed": [],
+    "removed": [
+      {
+        "provider": "openrouter",
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "contextWindow": 1024000
+      }
+    ],
     "comparedProviders": [
       "openrouter",
       "gemini",
