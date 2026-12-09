@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:44:41.385Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-08.md",
-  "totalModels": 46,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:47:49.592Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-09.md",
+  "totalModels": 47,
   "providers": [
     {
       "id": "openrouter",
       "display": "OpenRouter",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "freeType": "零价格模型",
       "freeBasis": "实时目录中仅保留 `:free` 或 `openrouter/free`、输入输出价格均为 0、仅输出文本的模型",
       "risk": "免费账号通常共享日请求额度；上游目录和限额会变",
@@ -33,6 +33,11 @@
           "id": "liquid/lfm-3-1.7b:free",
           "displayName": "LiquidAI: LFM3-1.7B (free)",
           "contextWindow": 262144
+        },
+        {
+          "id": "meta/muse-ember-1.1:free",
+          "displayName": "Meta: Muse Ember 1.1 (free)",
+          "contextWindow": 1048576
         },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -344,16 +349,16 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-07",
-    "added": [],
-    "removed": [
+    "comparedWith": "2026-12-08",
+    "added": [
       {
         "provider": "openrouter",
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-        "contextWindow": 1024000
+        "id": "meta/muse-ember-1.1:free",
+        "displayName": "Meta: Muse Ember 1.1 (free)",
+        "contextWindow": 1048576
       }
     ],
+    "removed": [],
     "comparedProviders": [
       "openrouter",
       "gemini",
