@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:26:59.941Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-10.md",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:35:44.145Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-11.md",
   "totalModels": 46,
   "providers": [
     {
@@ -344,16 +344,9 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-09",
+    "comparedWith": "2026-12-10",
     "added": [],
-    "removed": [
-      {
-        "provider": "openrouter",
-        "id": "particle-ai/particle-1:free",
-        "displayName": "Particle AI: Particle-1 (free)",
-        "contextWindow": 1048576
-      }
-    ],
+    "removed": [],
     "comparedProviders": [
       "openrouter",
       "gemini",
