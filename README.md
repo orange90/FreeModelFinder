@@ -33,13 +33,13 @@
 
 <!-- AUDIT-SUMMARY-START -->
 
-> **目录审计于 2026-12-13（Asia/Shanghai）更新：46 个免费模型入口，覆盖 7/10 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
+> **目录审计于 2026-12-14（Asia/Shanghai）更新：48 个免费模型入口，覆盖 7/10 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
 
 > 本次目录失败：GitHub Models、Cohere、Hugging Face。
 
 | Provider      | 状态    | 免费模型数 | 免费类型              |
 | ------------- | ------- | ---------: | --------------------- |
-| OpenRouter    | 🟢 正常 |         12 | 零价格模型            |
+| OpenRouter    | 🟢 正常 |         14 | 零价格模型            |
 | Google Gemini | 🟢 正常 |          5 | 账号 Free Tier        |
 | Zhipu AI      | 🟢 正常 |          2 | 官方免费型号          |
 | SiliconFlow   | 🟢 正常 |          5 | 免费白名单            |
@@ -50,18 +50,27 @@
 | Hugging Face  | 🔴 失败 |   暂不可用 | 实时零价端点          |
 | SenseNova     | 🟢 正常 |          3 | 实时零价模型          |
 
-[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-13.md)
+[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-14.md)
 
 ### 今日变化
 
-与 2026-12-12 相比，成功比较的 7 个 Provider 模型清单没有变化。
+与 2026-12-13 相比，在成功比较的 7 个 Provider 中：**新增 2 个，移除 0 个**。
+
+<details>
+<summary>查看新增的 2 个模型</summary>
+
+- `openrouter:~z-ai/glm-latest:free`
+- `openrouter:z-ai/glm-5.3:free`
+
+</details>
 
 ### 展开完整模型列表
 
 <details>
-<summary><strong>OpenRouter · 12 个模型</strong></summary>
+<summary><strong>OpenRouter · 14 个模型</strong></summary>
 
 - `openrouter:~recursive/flint-latest:free` — Recursive: Flint Latest (free)
+- `openrouter:~z-ai/glm-latest:free` — Z.ai: GLM Latest (free)
 - `openrouter:google/gemma-4-26b-a4b-it:free` — Google: Gemma 4 26B A4B (free)
 - `openrouter:google/gemma-4-31b-it:free` — Google: Gemma 4 31B (free)
 - `openrouter:liquid/lfm-3-1.7b:free` — LiquidAI: LFM3-1.7B (free)
@@ -73,6 +82,7 @@
 - `openrouter:openrouter/free` — Free Models Router
 - `openrouter:recursive/flint-v1.1:free` — Recursive: Flint 1.1 (free)
 - `openrouter:scaledown/toolcall:free` — ScaleDown: Toolcall (free)
+- `openrouter:z-ai/glm-5.3:free` — Z.ai: GLM 5.3 (free)
 
 </details>
 

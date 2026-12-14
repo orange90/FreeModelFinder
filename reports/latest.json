@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:40:56.209Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-13.md",
-  "totalModels": 46,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:00:15.692Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-14.md",
+  "totalModels": 48,
   "providers": [
     {
       "id": "openrouter",
       "display": "OpenRouter",
       "status": "ok",
-      "count": 12,
+      "count": 14,
       "freeType": "零价格模型",
       "freeBasis": "实时目录中仅保留 `:free` 或 `openrouter/free`、输入输出价格均为 0、仅输出文本的模型",
       "risk": "免费账号通常共享日请求额度；上游目录和限额会变",
@@ -18,6 +18,11 @@
           "id": "~recursive/flint-latest:free",
           "displayName": "Recursive: Flint Latest (free)",
           "contextWindow": 262144
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "displayName": "Z.ai: GLM Latest (free)",
+          "contextWindow": 1048576
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -73,6 +78,11 @@
           "id": "scaledown/toolcall:free",
           "displayName": "ScaleDown: Toolcall (free)",
           "contextWindow": 1000000
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "displayName": "Z.ai: GLM 5.3 (free)",
+          "contextWindow": 1048576
         }
       ]
     },
@@ -344,8 +354,21 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-12",
-    "added": [],
+    "comparedWith": "2026-12-13",
+    "added": [
+      {
+        "provider": "openrouter",
+        "id": "~z-ai/glm-latest:free",
+        "displayName": "Z.ai: GLM Latest (free)",
+        "contextWindow": 1048576
+      },
+      {
+        "provider": "openrouter",
+        "id": "z-ai/glm-5.3:free",
+        "displayName": "Z.ai: GLM 5.3 (free)",
+        "contextWindow": 1048576
+      }
+    ],
     "removed": [],
     "comparedProviders": [
       "openrouter",
