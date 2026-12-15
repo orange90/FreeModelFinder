@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T10:00:15.692Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-14.md",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:02:21.610Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-16.md",
   "totalModels": 48,
   "providers": [
     {
@@ -354,21 +354,8 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-13",
-    "added": [
-      {
-        "provider": "openrouter",
-        "id": "~z-ai/glm-latest:free",
-        "displayName": "Z.ai: GLM Latest (free)",
-        "contextWindow": 1048576
-      },
-      {
-        "provider": "openrouter",
-        "id": "z-ai/glm-5.3:free",
-        "displayName": "Z.ai: GLM 5.3 (free)",
-        "contextWindow": 1048576
-      }
-    ],
+    "comparedWith": "2026-12-14",
+    "added": [],
     "removed": [],
     "comparedProviders": [
       "openrouter",
