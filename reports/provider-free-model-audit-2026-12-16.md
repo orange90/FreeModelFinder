@@ -35,13 +35,13 @@
 - `google/gemma-4-26b-a4b-it:free` — Google: Gemma 4 26B A4B  (free)
 - `google/gemma-4-31b-it:free` — Google: Gemma 4 31B (free)
 - `liquid/lfm-3-1.7b:free` — LiquidAI: LFM3-1.7B (free)
-- `meta/muse-ember-1.1:free` — Meta: Muse Ember 1.1 (free)
 - `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` — NVIDIA: Nemotron 3 Nano Omni (free)
 - `nvidia/nemotron-3-ultra-550b-a55b:free` — NVIDIA: Nemotron 3 Ultra (free)
 - `nvidia/nemotron-3.5-lightning:free` — NVIDIA: Nemotron 3.5 Lightning (free)
 - `nvidia/nemotron-3.5-super-vl:free` — NVIDIA: Nemotron 3.5 Super VL (free)
 - `openrouter/free` — Free Models Router
 - `recursive/flint-v1.1:free` — Recursive: Flint 1.1 (free)
+- `scaledown/toolcall-fast:free` — ScaleDown: Toolcall Fast (free)
 - `scaledown/toolcall:free` — ScaleDown: Toolcall (free)
 - `z-ai/glm-5.3:free` — Z.ai: GLM 5.3 (free)
 

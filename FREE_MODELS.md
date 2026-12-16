@@ -10,7 +10,15 @@
 
 ## 今日变化
 
-与 2026-12-14 相比，成功比较的 7 个 Provider 模型清单没有变化。
+与 2026-12-16 相比，在成功比较的 7 个 Provider 中：**新增 1 个，移除 1 个**。
+
+### 新增
+
+- `openrouter:scaledown/toolcall-fast:free`
+
+### 移除
+
+- `openrouter:meta/muse-ember-1.1:free`
 
 ## Provider 汇总
 
@@ -43,13 +51,13 @@
 | `openrouter:google/gemma-4-26b-a4b-it:free`                     | Google: Gemma 4 26B A4B (free)        |     262.1K |
 | `openrouter:google/gemma-4-31b-it:free`                         | Google: Gemma 4 31B (free)            |     262.1K |
 | `openrouter:liquid/lfm-3-1.7b:free`                             | LiquidAI: LFM3-1.7B (free)            |     262.1K |
-| `openrouter:meta/muse-ember-1.1:free`                           | Meta: Muse Ember 1.1 (free)           |         1M |
 | `openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | NVIDIA: Nemotron 3 Nano Omni (free)   |       256K |
 | `openrouter:nvidia/nemotron-3-ultra-550b-a55b:free`             | NVIDIA: Nemotron 3 Ultra (free)       |         1M |
 | `openrouter:nvidia/nemotron-3.5-lightning:free`                 | NVIDIA: Nemotron 3.5 Lightning (free) |         1M |
 | `openrouter:nvidia/nemotron-3.5-super-vl:free`                  | NVIDIA: Nemotron 3.5 Super VL (free)  |         1M |
 | `openrouter:openrouter/free`                                    | Free Models Router                    |       200K |
 | `openrouter:recursive/flint-v1.1:free`                          | Recursive: Flint 1.1 (free)           |     262.1K |
+| `openrouter:scaledown/toolcall-fast:free`                       | ScaleDown: Toolcall Fast (free)       |       100K |
 | `openrouter:scaledown/toolcall:free`                            | ScaleDown: Toolcall (free)            |         1M |
 | `openrouter:z-ai/glm-5.3:free`                                  | Z.ai: GLM 5.3 (free)                  |         1M |
 
