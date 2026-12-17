@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:52:05.007Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-16.md",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:29:52.173Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-17.md",
   "totalModels": 48,
   "providers": [
     {
@@ -355,22 +355,8 @@
   ],
   "changes": {
     "comparedWith": "2026-12-16",
-    "added": [
-      {
-        "provider": "openrouter",
-        "id": "scaledown/toolcall-fast:free",
-        "displayName": "ScaleDown: Toolcall Fast (free)",
-        "contextWindow": 100000
-      }
-    ],
-    "removed": [
-      {
-        "provider": "openrouter",
-        "id": "meta/muse-ember-1.1:free",
-        "displayName": "Meta: Muse Ember 1.1 (free)",
-        "contextWindow": 1048576
-      }
-    ],
+    "added": [],
+    "removed": [],
     "comparedProviders": [
       "openrouter",
       "gemini",
