@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T01:22:05.241Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-19.md",
-  "totalModels": 48,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:02:58.014Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-20.md",
+  "totalModels": 49,
   "providers": [
     {
       "id": "openrouter",
       "display": "OpenRouter",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "freeType": "零价格模型",
       "freeBasis": "实时目录中仅保留 `:free` 或 `openrouter/free`、输入输出价格均为 0、仅输出文本的模型",
       "risk": "免费账号通常共享日请求额度；上游目录和限额会变",
@@ -63,6 +63,11 @@
           "id": "openrouter/free",
           "displayName": "Free Models Router",
           "contextWindow": 200000
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "displayName": "Prime Intellect: INTELLECT-4 (free)",
+          "contextWindow": 1048576
         },
         {
           "id": "recursive/flint-v1.1:free",
@@ -354,8 +359,15 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-18",
-    "added": [],
+    "comparedWith": "2026-12-19",
+    "added": [
+      {
+        "provider": "openrouter",
+        "id": "prime-intellect/intellect-4:free",
+        "displayName": "Prime Intellect: INTELLECT-4 (free)",
+        "contextWindow": 1048576
+      }
+    ],
     "removed": [],
     "comparedProviders": [
       "openrouter",
