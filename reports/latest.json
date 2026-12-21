@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T01:02:58.014Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-20.md",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:18:11.191Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-21.md",
   "totalModels": 49,
   "providers": [
     {
@@ -359,15 +359,8 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-19",
-    "added": [
-      {
-        "provider": "openrouter",
-        "id": "prime-intellect/intellect-4:free",
-        "displayName": "Prime Intellect: INTELLECT-4 (free)",
-        "contextWindow": 1048576
-      }
-    ],
+    "comparedWith": "2026-12-20",
+    "added": [],
     "removed": [],
     "comparedProviders": [
       "openrouter",
