@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:14:10.388Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-29.md",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:44:48.175Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-30.md",
   "totalModels": 49,
   "providers": [
     {
@@ -359,7 +359,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-28",
+    "comparedWith": "2026-12-29",
     "added": [],
     "removed": [],
     "comparedProviders": [
