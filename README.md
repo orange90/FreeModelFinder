@@ -33,16 +33,16 @@
 
 <!-- AUDIT-SUMMARY-START -->
 
-> **目录审计于 2026-12-31（Asia/Shanghai）更新：49 个免费模型入口，覆盖 7/10 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
+> **目录审计于 2027-01-01（Asia/Shanghai）更新：44 个免费模型入口，覆盖 6/10 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
 
-> 本次目录失败：GitHub Models、Cohere、Hugging Face。
+> 本次目录失败：SiliconFlow、GitHub Models、Cohere、Hugging Face。
 
 | Provider      | 状态    | 免费模型数 | 免费类型              |
 | ------------- | ------- | ---------: | --------------------- |
 | OpenRouter    | 🟢 正常 |         15 | 零价格模型            |
 | Google Gemini | 🟢 正常 |          5 | 账号 Free Tier        |
 | Zhipu AI      | 🟢 正常 |          2 | 官方免费型号          |
-| SiliconFlow   | 🟢 正常 |          5 | 免费白名单            |
+| SiliconFlow   | 🔴 失败 |   暂不可用 | 免费白名单            |
 | ModelScope    | 🟢 正常 |         16 | 账号免费额度          |
 | NVIDIA NIM    | 🟢 正常 |          3 | 免费开发端点          |
 | GitHub Models | 🔴 失败 |   暂不可用 | 原型开发额度          |
@@ -50,11 +50,11 @@
 | Hugging Face  | 🔴 失败 |   暂不可用 | 实时零价端点          |
 | SenseNova     | 🟢 正常 |          3 | 实时零价模型          |
 
-[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-31.md)
+[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2027-01-01.md)
 
 ### 今日变化
 
-与 2026-12-30 相比，成功比较的 7 个 Provider 模型清单没有变化。
+与 2026-12-31 相比，成功比较的 6 个 Provider 模型清单没有变化。
 
 ### 展开完整模型列表
 
@@ -95,17 +95,6 @@
 
 - `zhipu:glm-4-flash` — GLM-4-Flash
 - `zhipu:glm-4.7-flash` — GLM-4.7-Flash
-
-</details>
-
-<details>
-<summary><strong>SiliconFlow · 5 个模型</strong></summary>
-
-- `siliconflow:Qwen/Qwen2.5-7B-Instruct`
-- `siliconflow:Qwen/Qwen3-8B`
-- `siliconflow:tencent/Hunyuan-MT-7B`
-- `siliconflow:THUDM/GLM-4-9B-0414`
-- `siliconflow:THUDM/GLM-Z1-9B-0414`
 
 </details>
 

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T02:48:19.968Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-31.md",
-  "totalModels": 49,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T02:47:03.549Z",
+  "reportPath": "reports/provider-free-model-audit-2027-01-01.md",
+  "totalModels": 44,
   "providers": [
     {
       "id": "openrouter",
@@ -151,38 +151,12 @@
     {
       "id": "siliconflow",
       "display": "SiliconFlow",
-      "status": "ok",
-      "count": 5,
+      "status": "error",
+      "count": 0,
       "freeType": "免费白名单",
       "freeBasis": "平台免费型号白名单与实时模型目录取交集",
       "risk": "赠金或试用模型不视为零价；上游目录异常时会报告失败而非伪造空目录",
-      "models": [
-        {
-          "id": "Qwen/Qwen2.5-7B-Instruct",
-          "displayName": "Qwen/Qwen2.5-7B-Instruct",
-          "contextWindow": null
-        },
-        {
-          "id": "Qwen/Qwen3-8B",
-          "displayName": "Qwen/Qwen3-8B",
-          "contextWindow": null
-        },
-        {
-          "id": "tencent/Hunyuan-MT-7B",
-          "displayName": "tencent/Hunyuan-MT-7B",
-          "contextWindow": null
-        },
-        {
-          "id": "THUDM/GLM-4-9B-0414",
-          "displayName": "THUDM/GLM-4-9B-0414",
-          "contextWindow": null
-        },
-        {
-          "id": "THUDM/GLM-Z1-9B-0414",
-          "displayName": "THUDM/GLM-Z1-9B-0414",
-          "contextWindow": null
-        }
-      ]
+      "models": []
     },
     {
       "id": "modelscope",
@@ -359,14 +333,13 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-30",
+    "comparedWith": "2026-12-31",
     "added": [],
     "removed": [],
     "comparedProviders": [
       "openrouter",
       "gemini",
       "zhipu",
-      "siliconflow",
       "modelscope",
       "nvidia",
       "sensenova"
